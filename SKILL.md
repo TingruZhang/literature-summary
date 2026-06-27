@@ -1,5 +1,5 @@
 ---
-name: literature-summary
+name: skill-literature-summary
 description: Summarize academic papers into a Chinese application-oriented literature note for grant/proposal writing. Use when the user asks for 文献总结, 论文总结, 文献速览, 对标申请书, 从论文提炼申请书启发, or wants a structured note with keywords, one-sentence overview, motivation/challenges, contributions/methods, and NSFC-style proposal implications.
 ---
 
