@@ -16,14 +16,14 @@ The skill is designed for proposal and grant writing. It summarizes papers into 
 Clone this repository into your Codex skills directory:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/skill-literature-summary.git ~/.codex/skills/skill-literature-summary
+git clone https://github.com/YOUR-USERNAME/skill-literature-summary.git ~/.codex/skills/literature-summary
 ```
 
 If you already have this folder locally, copy it as:
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R skill-literature-summary ~/.codex/skills/skill-literature-summary
+cp -R skill-literature-summary ~/.codex/skills/literature-summary
 ```
 
 ## Contents
@@ -36,7 +36,7 @@ cp -R skill-literature-summary ~/.codex/skills/skill-literature-summary
 Ask Codex to use the skill by name:
 
 ```text
-Use $skill-literature-summary to summarize this paper for grant proposal writing.
+Use $literature-summary to summarize this paper for grant proposal writing.
 ```
 
 You can provide a PDF path, DOI, title, pasted abstract, paper text, target proposal direction, or preferred output depth.

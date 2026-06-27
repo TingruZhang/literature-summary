@@ -1,6 +1,6 @@
 interface:
   display_name: "申请书导向文献总结"
   short_description: "把论文整理成申请书可用的结构化中文笔记。"
-  default_prompt: "Use $skill-literature-summary to summarize this paper for grant proposal writing."
+  default_prompt: "Use $literature-summary to summarize this paper for grant proposal writing."
 policy:
   allow_implicit_invocation: true
