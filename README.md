@@ -1,4 +1,4 @@
-# Lit Application Summary Skill
+# Literature Summary Skill
 
 This repository contains a Codex skill for turning academic papers into Chinese, grant-oriented literature notes.
 
@@ -16,14 +16,14 @@ The skill is designed for proposal and grant writing. It summarizes papers into 
 Clone this repository into your Codex skills directory:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/lit-application-summary.git ~/.codex/skills/lit-application-summary
+git clone https://github.com/YOUR-USERNAME/literature-summary.git ~/.codex/skills/literature-summary
 ```
 
 If you already have this folder locally, copy it as:
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R lit-application-summary ~/.codex/skills/lit-application-summary
+cp -R literature-summary ~/.codex/skills/literature-summary
 ```
 
 ## Contents
@@ -36,7 +36,7 @@ cp -R lit-application-summary ~/.codex/skills/lit-application-summary
 Ask Codex to use the skill by name:
 
 ```text
-Use $lit-application-summary to summarize this paper for grant proposal writing.
+Use $literature-summary to summarize this paper for grant proposal writing.
 ```
 
 You can provide a PDF path, DOI, title, pasted abstract, paper text, target proposal direction, or preferred output depth.
